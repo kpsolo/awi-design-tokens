@@ -7417,6 +7417,32 @@
           }
         }
       }
+    },
+    "shake-bonus": {
+      "card": {
+        "fill": {
+          "1": {
+            "value": "{core.brand-60.700}",
+            "type": "color",
+            "description": "main banner"
+          },
+          "2": {
+            "value": "{semantic.gradients.3}",
+            "type": "color"
+          }
+        },
+        "border": {
+          "1": {
+            "value": "{core.white.a15}",
+            "type": "color",
+            "description": "main banner"
+          },
+          "2": {
+            "value": "{core.white.a25}",
+            "type": "color"
+          }
+        }
+      }
     }
   },
   "scale-1": {

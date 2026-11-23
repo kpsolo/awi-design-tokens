@@ -6982,6 +6982,32 @@
           }
         }
       }
+    },
+    "shake-bonus": {
+      "card": {
+        "fill": {
+          "1": {
+            "value": "{core.white.a0}",
+            "type": "color",
+            "description": "main banner"
+          },
+          "2": {
+            "value": "{core.brand-30.50}",
+            "type": "color"
+          }
+        },
+        "border": {
+          "1": {
+            "value": "{core.white.a0}",
+            "type": "color",
+            "description": "main banner"
+          },
+          "2": {
+            "value": "linear-gradient(130deg, #FFD15A 5.15%, #FFA600 26.44%, #B8D93A 46.53%, rgba(53, 201, 186, 0.60) 69.65%)",
+            "type": "color"
+          }
+        }
+      }
     }
   },
   "scale-1": {

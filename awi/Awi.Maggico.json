@@ -5041,6 +5041,10 @@
           "default": {
             "value": "{core.white.a8}",
             "type": "color"
+          },
+          "static": {
+            "value": "{core.white.a8}",
+            "type": "color"
           }
         },
         "text": {
@@ -5049,6 +5053,10 @@
             "type": "color"
           },
           "default": {
+            "value": "{core.grey.100}",
+            "type": "color"
+          },
+          "static": {
             "value": "{core.grey.100}",
             "type": "color"
           }

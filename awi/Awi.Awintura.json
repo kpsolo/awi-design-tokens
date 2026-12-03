@@ -4371,6 +4371,10 @@
           "default": {
             "value": "{core.white.a8}",
             "type": "color"
+          },
+          "static": {
+            "value": "{core.white.a8}",
+            "type": "color"
           }
         },
         "text": {
@@ -4380,6 +4384,10 @@
           },
           "default": {
             "value": "{semantic.text.default.heading}",
+            "type": "color"
+          },
+          "static": {
+            "value": "{core.grey.100}",
             "type": "color"
           }
         }

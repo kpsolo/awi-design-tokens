@@ -4997,10 +4997,6 @@
           "active": {
             "value": "{semantic.gradients.1}",
             "type": "color"
-          },
-          "static": {
-            "value": "{semantic.gradients.1}",
-            "type": "color"
           }
         },
         "content": {
@@ -5011,10 +5007,6 @@
           "active": {
             "value": "{core.brand-30.500}",
             "type": "color"
-          },
-          "static": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
           }
         },
         "border": {
@@ -5023,10 +5015,6 @@
             "type": "color"
           },
           "active": {
-            "value": "{core.brand-30.500}",
-            "type": "color"
-          },
-          "static": {
             "value": "{core.brand-30.500}",
             "type": "color"
           }

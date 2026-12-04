@@ -5009,10 +5009,6 @@
           "active": {
             "value": "{core.grey.600}",
             "type": "color"
-          },
-          "static": {
-            "value": "{core.grey.600}",
-            "type": "color"
           }
         },
         "content": {
@@ -5023,10 +5019,6 @@
           "active": {
             "value": "{semantic.text.default.heading}",
             "type": "color"
-          },
-          "static": {
-            "value": "{semantic.text.default.heading}",
-            "type": "color"
           }
         },
         "border": {
@@ -5035,10 +5027,6 @@
             "type": "color"
           },
           "active": {
-            "value": "{core.white.a100}",
-            "type": "color"
-          },
-          "static": {
             "value": "{core.white.a100}",
             "type": "color"
           }

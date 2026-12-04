@@ -4399,10 +4399,6 @@
             "type": "color"
           },
           "active": {
-            "value": "linear-gradient(180deg, rgba(141, 131, 123, 0.50) 0%, rgba(100, 80, 69, 0.50) 100%)",
-            "type": "color"
-          },
-          "static": {
             "value": "{semantic.gradients.9}",
             "type": "color"
           }
@@ -4413,10 +4409,6 @@
             "type": "color"
           },
           "active": {
-            "value": "{core.brand-10.500}",
-            "type": "color"
-          },
-          "static": {
             "value": "{core.brand-10.500}",
             "type": "color"
           }
@@ -4439,10 +4431,6 @@
             "type": "color"
           },
           "active": {
-            "value": "{core.brand-10.500}",
-            "type": "color"
-          },
-          "static": {
             "value": "{core.brand-10.500}",
             "type": "color"
           }

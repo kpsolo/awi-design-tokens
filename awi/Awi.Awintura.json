@@ -8715,6 +8715,10 @@
         "disabled": {
           "value": "{core.brand-60.500}",
           "type": "color"
+        },
+        "active": {
+          "value": "{semantic.text.brand.primary}",
+          "type": "color"
         }
       },
       "static": {

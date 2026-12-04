@@ -8685,6 +8685,10 @@
         "disabled": {
           "value": "{semantic.text.disabled.primary}",
           "type": "color"
+        },
+        "active": {
+          "value": "{semantic.text.brand.primary}",
+          "type": "color"
         }
       },
       "static": {

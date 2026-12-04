@@ -5009,6 +5009,10 @@
           "active": {
             "value": "{core.grey.600}",
             "type": "color"
+          },
+          "static": {
+            "value": "linear-gradient(180deg, rgba(141, 131, 123, 0.50) 0%, rgba(100, 80, 69, 0.50) 100%)",
+            "type": "color"
           }
         },
         "content": {
@@ -5019,6 +5023,10 @@
           "active": {
             "value": "{semantic.text.default.heading}",
             "type": "color"
+          },
+          "static": {
+            "value": "{core.brand-10.500}",
+            "type": "color"
           }
         },
         "border": {
@@ -5028,6 +5036,10 @@
           },
           "active": {
             "value": "{core.white.a100}",
+            "type": "color"
+          },
+          "static": {
+            "value": "{core.brand-10.500}",
             "type": "color"
           }
         },
